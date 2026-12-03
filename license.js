@@ -1,15 +1,15 @@
 /* Exam Prep offline license gate. Public verification key is inserted by build_release.py. */
 'use strict';
 const SELLER_PUBLIC_KEY_PEM = `-----BEGIN PUBLIC KEY-----
-MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAtRv+M+ggh/xK6SAaeXKV
-2dXq4TBxEBi+mtoIHFBX9bggXeeSnLBss87q9lV8pQfUBfq375vC+m1DwFAxRcc8
-weYiiA1KsyyBWd84lYR1VBYmVd6dagBncXu8O1A5m92wZuzOu7PrIT9iL5Wwa/BJ
-7/9lOeHmK7cVzUDLr3Bk4AwNYQNNjwhNFG2YB4NKXHXfIAjvQ6VZ12thKt/e4RYN
-J0FlfeEcbjFCGJHE+nf38HSjHqhUKOfcmasCJ3cfWXJpqt/ZQQ4uubok6P4AqC2U
-pYPI0f6Ex9scf9vaN5shwWtKIpD0sSMF/EH1h9QT/UdURikoLnJCzjlOWsVKnOtP
-wLWNtpk+0yMAJIkAxE2FQrZuK5xO8AenypP94hNEql2SvaVDKQauDTcuq4ZVTbtR
-I4F3vX4W78vwvHqkmqZL1DOg0oqkf5I8Pge5quIYsN2lr40j3pGNxa0UdQqZZFH3
-MWCYtMm0vzsBCgTAylOO7ii3MjSxcHYbLuqQi4eYRAsdAgMBAAE=
+MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAvtrrrJeLF1k8V1hwFmXU
+Fds1n/+RiLLtOXOl7cIxqG/nV5pHwV/0Fqw26QdAfiYfwp/jwFBZq37AfheHPBR9
+sWSa0QkCF6MUTkhTJ8dqVVefCaqmnFIQtEqD7J3z35SpC7PRjDMRy/u6QAPZOrB+
+9ydHemGJAbJn3cBgzjysUzJAnVlVWYZqnaPuJov9aGDORiQvPgLhH1HRu4nyoeFn
+OyJKj8n8l83/dQ/Fh/d2/qNxEhmHdVWLztzYezuNfMW803eCMVCAlU1d66ptMfB9
+3V5GpJHLJJpeSoWnliBmfWImUNRYYHNdfigiy8aGfnxw0c8rIyyZ42NuP6sLlC9V
+H8qQ04qAFjuIcfq4gQ+KUe+s1BpJPRXw2jYG9NrWYHjsiLFavzO8qBuYwvYTR/re
+JqObOnfrzojRKEYWIEwayrsefxodF4vx2PpgpvplVCA9Ewv7S3cBOtngxtKnOvoM
+8WK5ho/BBHlXp25PvU/i/2dy96GbCB0JuxQlC9mCveV9AgMBAAE=
 -----END PUBLIC KEY-----
 `;
 const PRODUCT_ID = 'exam-prep-webtech-178';
